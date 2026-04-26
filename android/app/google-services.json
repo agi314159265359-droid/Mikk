@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "329737937806",
+    "project_id": "mikk-9e7d6",
+    "storage_bucket": "mikk-9e7d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:329737937806:android:3312fa362ef0b0f5813adf",
+        "android_client_info": {
+          "package_name": "com.mikk.mikk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8Qyc29mgBl6ljoKTmASI0bZ2igBfR7W0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

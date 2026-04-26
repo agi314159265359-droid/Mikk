@@ -1,0 +1,2 @@
+D:/Mikk/android/app/.cxx/RelWithDebInfo/1q5t8673/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/Mikk/android/app/.cxx/RelWithDebInfo/1q5t8673/armeabi-v7a/CMakeFiles/rebuild_cache.dir
